@@ -29,6 +29,8 @@ let
   toLuaFile = file: builtins.readFile file;
 in
   {
+    xdg.configFile."nvim/key-bindings.md".source = ../../key-bindings.md;
+
     programs.neovim = {
       enable = true;
       defaultEditor = true;
@@ -67,6 +69,7 @@ in
             p.latex
             p.lua
             p.markdown
+            p.markdown_inline
             p.nix
             p.r
             p.ruby
@@ -172,7 +175,12 @@ in
           config = toLuaFile ../../dotfiles/nvim/plugins/opencode.lua;
         }
 
-        # Other
+        # Markdown
+        {
+          plugin = render-markdown-nvim;
+          type = "lua";
+          config = toLuaFile ../../dotfiles/nvim/plugins/render-markdown.lua;
+        }
         markdown-preview-nvim
 
         # Rust

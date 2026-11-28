@@ -1,8 +1,8 @@
 # Keys Reference
 
-> **Quick access:** `keys` in a shell · `<leader>?` in Neovim  
-> **Quit:** `q` in Glow · `:q` in Neovim  
-> **Neovim leader:** `\` (not remapped)
+> - **Quick access:** `keys` in a shell · `<leader>?` in Neovim
+> - **Quit:** `q` in Glow · `:q` in Neovim
+> - **Neovim leader:** `\` (not remapped)
 
 ## Kitty
 

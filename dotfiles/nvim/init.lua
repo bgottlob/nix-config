@@ -57,3 +57,9 @@ vim.api.nvim_create_autocmd("FileChangedShellPost", {
 
 -- Set up vim-slime for use within kitty
 vim.g.slime_target = "kitty"
+
+-- Open the personal key binding reference installed next to this config
+local key_bindings_file = vim.fn.stdpath("config") .. "/key-bindings.md"
+vim.keymap.set("n", "<leader>?", function()
+  vim.cmd("botright split | view " .. vim.fn.fnameescape(key_bindings_file))
+end, { desc = "Key bindings" })

@@ -8,6 +8,7 @@
     syntaxHighlighting.enable = true;
     enableVteIntegration = true;
     defaultKeymap = "viins";
+    shellAliases.keys = "glow --pager ${../../key-bindings.md}";
     initContent = ''
       [[ ! -f ${../../dotfiles/p10k.zsh} ]] || source ${../../dotfiles/p10k.zsh}
       [[ ! -f "$HOME/.zshrc.system" ]] || source "$HOME/.zshrc.system"
