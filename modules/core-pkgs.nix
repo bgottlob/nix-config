@@ -9,7 +9,6 @@
     git
     gparted
     parted
-    tmux
     vim
     wget
   ];

@@ -55,5 +55,5 @@ vim.api.nvim_create_autocmd("FileChangedShellPost", {
   end,
 })
 
--- Set up vim-slime for use within tmux
-vim.g.slime_target = "tmux"
+-- Set up vim-slime for use within kitty
+vim.g.slime_target = "kitty"

@@ -7,7 +7,6 @@ let
     vim-slime
     vim-speeddating
     vim-surround
-    vim-tmux-navigator
     vim-unimpaired
   ];
 

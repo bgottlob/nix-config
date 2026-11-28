@@ -37,7 +37,6 @@
     ./neovim.nix
     ./opencode.nix
     ./rstudio.nix
-    ./tmux.nix
     ./zsh.nix
   ];
 }
