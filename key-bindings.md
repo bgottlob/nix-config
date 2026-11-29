@@ -102,6 +102,7 @@ Start with `Ctrl+Shift+P`, then press one of:
 | --- | --- |
 | `Ctrl+H` / `J` / `K` / `L` | Move left / down / up / right between Neovim splits and kitty panes |
 | `Alt+H` / `J` / `K` / `L` | Resize left / down / up / right in Neovim or kitty |
+| `Ctrl+Alt+H` / `J` / `K` / `L` | Move directly from Terminal-Insert mode, including OpenCode |
 
 ### Files, search, and tree
 
@@ -137,17 +138,30 @@ Start with `Ctrl+Shift+P`, then press one of:
 | `<leader>gH` | Repository history |
 | `-` / `X` in file panel | Stage/unstage / discard file |
 
-### OpenCode
+### OpenCode: Neovim plugin
 
 | Key binding | Action |
 | --- | --- |
 | `<leader>ot` | Toggle OpenCode pane |
+| `Ctrl+.` | Toggle OpenCode from normal or Terminal-Insert mode |
 | `<leader>oA` | Toggle auto-approve; restarts pane |
 | `<leader>oa` | Ask with `@this` context |
 | `<leader>os` | Select prompt or context |
 | `go{motion}` | Send range to OpenCode |
 | `goo` | Send current line to OpenCode |
 | `Alt+O` in picker | Send picked items to OpenCode |
+
+### OpenCode: TUI scrolling and transcript
+
+| Key binding | Action |
+| --- | --- |
+| `PageUp` / `PageDown` | Scroll transcript up / down one page |
+| `Ctrl+Alt+U` / `D` | Scroll transcript up / down half a page |
+| `Ctrl+Alt+B` / `F` | Scroll transcript up / down one page |
+| `Ctrl+Y` / `E` | Scroll transcript up / down one line |
+| `Home` / `End` | Go to first / last message |
+| `Ctrl+Alt+E` | Move to end of prompt input (moved from `Ctrl+E`) |
+| `Ctrl+X`, then `X` | Export transcript to `$EDITOR` for native scrolling, search, and yanking |
 
 ### Editing plugins
 

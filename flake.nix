@@ -36,6 +36,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.backupFileExtension = "backup";
               home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];
@@ -49,6 +50,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.backupFileExtension = "backup";
               home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];
@@ -64,6 +66,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.backupFileExtension = "backup";
               home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];

@@ -38,11 +38,13 @@ vim.g.opencode_opts = {
   },
 }
 
--- Toggle the OpenCode pane. Normal mode only: a <leader> mapping in terminal
--- mode would add input delay when typing in OpenCode.
-vim.keymap.set('n', '<leader>ot', function()
+-- Toggle the OpenCode pane. <leader>ot is normal-only to avoid leader input
+-- delay in the terminal; Ctrl+. works in both normal and Terminal-Insert mode.
+local function toggle_opencode()
   require('snacks.terminal').toggle(opencode_cmd(), snacks_terminal_opts)
-end, { desc = 'Toggle OpenCode' })
+end
+vim.keymap.set('n', '<leader>ot', toggle_opencode, { desc = 'Toggle OpenCode' })
+vim.keymap.set({ 'n', 't' }, '<C-.>', toggle_opencode, { desc = 'Toggle OpenCode' })
 
 -- Toggle auto-approve by restarting the pane's TUI with or without --auto on
 -- the same session. OpenCode has no mid-session toggle.
