@@ -38,6 +38,7 @@
     ./neovim.nix
     ./opencode.nix
     ./rstudio.nix
+    ./smart-splits.nix
     ./zsh.nix
   ];
 }

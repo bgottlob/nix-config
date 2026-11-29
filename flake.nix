@@ -13,11 +13,17 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    smart-splits-backend-kitty = {
+      url = "github:smart-splits-nvim/backend-kitty";
+      flake = false;
+    };
   };
 
-  outputs = { nixpkgs, nix-darwin, home-manager, ... }:
+  outputs = inputs@{ nixpkgs, nix-darwin, home-manager, ... }:
   {
       homeConfigurations."bgottlob" = home-manager.lib.homeManagerConfiguration {
+        extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
         modules = [ ./home.nix ];
       };
 
@@ -30,6 +36,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];
         };
@@ -42,6 +49,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];
         };
@@ -56,6 +64,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
+              home-manager.extraSpecialArgs.backend-kitty-src = inputs.smart-splits-backend-kitty;
             }
           ];
         };

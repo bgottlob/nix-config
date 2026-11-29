@@ -96,6 +96,13 @@ Start with `Ctrl+Shift+P`, then press one of:
 
 ## Neovim
 
+### Splits and kitty panes: smart-splits
+
+| Key binding | Action |
+| --- | --- |
+| `Ctrl+H` / `J` / `K` / `L` | Move left / down / up / right between Neovim splits and kitty panes |
+| `Alt+H` / `J` / `K` / `L` | Resize left / down / up / right in Neovim or kitty |
+
 ### Files, search, and tree
 
 | Key binding | Action |
