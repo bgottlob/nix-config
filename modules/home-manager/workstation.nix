@@ -18,6 +18,7 @@
 
   home.packages = with pkgs; [
     bat
+    gh
     glow
     jq
     yq
